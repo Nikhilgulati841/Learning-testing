@@ -1,16 +1,7 @@
-Need to Learn:																									
-Git config --global alias.st status																									
-Git config --global alias.st "status -sb"   --> if the command have spaces																									
-git config --global --unset alias.st																									
-git config --global --remove-selection alias    --> to remove all the alias																									
-git config --global init.defaultbranch main   --> means if not the initialization is taken place, only then we can set this up																									
-																									
-git check-ignore -v <file or path> --> will show due to which reason this files is being ignored																									
-git status --ignored --> will show all the files that are being ignored																									
-																									
-																									
-																									
-																									
+Need to Learn:																						
+git config --global init.defaultbranch main   --> means if not the initialization is taken place, only then we can set this up													
+
+																								
 wget <url>																									
 wget -O <naw_name_for the file file> <url>																									
 wget -P new/ <url> --> wget -P <path> <url>																									
