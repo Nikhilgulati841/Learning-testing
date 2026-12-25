@@ -2,3 +2,4 @@
 *.sql
 1/*
 !File2.sql
+*ignore.txt
