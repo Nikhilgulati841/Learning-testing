@@ -1,0 +1,39 @@
+Not commited 					
+# 1. Create and switch to test-branch (branched from origin/main)					
+git checkout -b test-branch origin/main					
+					
+# 2. Stage ONLY the single file you want					
+git add path/to/your-file.txt					
+					
+# 3. Commit just that file					
+git commit -m "Update single file"					
+					
+# 4. Push test-branch to remote					
+git push origin test-branch					
+					
+--Committed Locally--					
+# 1. Create and switch to test-branch from the clean remote state					
+git checkout -b test-branch origin/main	| git branch test-branch origin/main && git switch test-branch (if test-branch not exists) | git switch -C(for resetting if branch exists) test-branch origin/main				
+					
+# 2. Pull ONLY that single file's latest state from your local main branch					
+git checkout main -- path/to/your-file.txt | git restore -s main -sw -- <path> | -sw means --staged --worktree 				
+					
+# 3. Commit and push it to test-branch					
+git commit -m "Add single file from main"					
+git push origin test-branch					
+					
+					
+without any of the history a new branch					
+# 1. Create a brand-new empty branch with zero commit history					
+git checkout --orphan test-branch					
+					
+# 2. Remove all existing tracked files from the staging area					
+git rm -rf .					
+					
+# 3. Copy ONLY your single file from main (or leave it if it's already untracked in your folder)					
+git checkout main -- path/to/your-file.txt					
+					
+# 4. Stage, commit, and push just that single file					
+git add path/to/your-file.txt					
+git commit -m "Add single file only"					
+git push origin test-branch					
