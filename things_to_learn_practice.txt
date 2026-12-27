@@ -1,10 +1,8 @@
-Need to Learn:																						
-git config --global init.defaultbranch main   --> means if not the initialization is taken place, only then we can set this up													
 
 																								
 wget <url>																									
-wget -O <naw_name_for the file file> <url>																									
-wget -P new/ <url> --> wget -P <path> <url>																									
+wget -O <naw_name_for the file> <url>																									
+wget -p new/ <url> --> wget -P <path> <url>																									
 wget -i url.text																									
 wget -P new/ -i url.txt																									
 																									
