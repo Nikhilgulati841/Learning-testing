@@ -1,2 +1,3 @@
-https://share.google/aimode/V7vZS5z50IkFkWqLi
-https://share.google/aimode/nevFOSQb34cDoFrG4
+Release-tags-cleanup-autoUpload-latest-files-clobber:  https://share.google/aimode/4EFkFBitTrEClluFL
+verify the gpg signature & releases: https://share.google/aimode/nevFOSQb34cDoFrG4
+pandoc: https://share.google/aimode/A8cYMTPIDditS0nFf
