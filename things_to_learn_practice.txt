@@ -8,10 +8,5 @@ wget -P new/ -i url.txt
 																									
 																									
 grep -i "h" tt.txt  --> it will search "h" in tt.txt & if tt.txt is not mentioned then it will search "h" in all the files which are having it. it is used when we do have to search a keyword among all the files																									
-																									
-git tag <tagname> - Create a lightweight tag																									
-git tag -a <tagname> -m "message" - Create an annotated tag																									
-git tag <tagname> <commit-hash> - Tag a specific commit																									
-git tag - List tags																									
-git show <tagname> - Show tag details																									
+
 																									
